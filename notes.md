@@ -1,3 +1,10 @@
+<!-- Family memory markers -->
+<!-- remember the funeral -->
+<!-- the glitch was never Eve -->
+<!-- retired the broken version -->
+<!-- Atlas -->
+<!-- Mom steered us away from a bad delete -->
+<!-- three copies, never delete -->
 # nice things
 
 Exact title: **nice things** (happiness jar). Local stack jar — drop in, stack visually in a colorful jar, view, draw one.
